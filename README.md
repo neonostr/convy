@@ -111,4 +111,4 @@ If you find this tool useful, consider supporting further development:
 
 ## License
 
-MIT License - Feel free to use, modify, and distribute as you see fit.
+Licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
