@@ -19,21 +19,22 @@ export type Database = {
           created_at: string | null
           id: number
           provider: string
-          rates: Json
+          rates: NonNullable<Json>
           updated_at: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string | null
           id?: never
           provider: string
-          rates: Json
+          rates: NonNullable<Json>
           updated_at?: string | null
         }
         Update: {
           created_at?: string | null
           id?: never
           provider?: string
-          rates?: Json
+          rates?: NonNullable<Json>
           updated_at?: string | null
         }
         Relationships: []
@@ -44,6 +45,7 @@ export type Database = {
           id: number
           timestamp: string
         }
+        ComputedFields: never
         Insert: {
           event_type: string
           id?: number
